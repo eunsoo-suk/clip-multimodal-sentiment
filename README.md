@@ -94,13 +94,3 @@
   - Unit tests (`test/test_clip_utils.py`)
   - Analysis section (modality ablation, label disagreement, similarity bins,
     misclassified posts, image types)
-
-## Use of Claude Code Skills
-- We did not run the repo's `.claude/skills`; all three of us (Eunsoo Suk,
-  Fnu Hardik, Nishanth Reddy Adidela) used Claude directly for code review,
-  debugging, and the robustness checks (multiple seeds, leakage between
-  splits)
-
-## Changelog
-- 2026-12-02: Analysis, robustness checks (seeds, leakage), full README
-- 2026-11-26: Initial release
